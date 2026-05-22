@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "xlocale": "cpp",
+        "iostream": "cpp",
+        "utility": "cpp",
+        "algorithm": "cpp",
+        "vector": "cpp",
+        "xutility": "cpp",
+        "xstring": "cpp",
+        "list": "cpp",
+        "ostream": "cpp",
+        "xiosbase": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}

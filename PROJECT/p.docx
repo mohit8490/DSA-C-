@@ -1,0 +1,203 @@
+====== ONLINE FOOD ORDERING SYSTEM ======
+1. Place Order
+2. Exit
+Enter your choice: 1
+
+====== FOOD MENU ======
+1. Pizza - Rs 250
+2. Burger - Rs 120
+3. Pasta - Rs 180
+4. Sandwich - Rs 100
+5. French Fries - Rs 90
+6. Noodles - Rs 160
+7. Manchurian - Rs 170
+8. Paneer Tikka - Rs 220
+9. Chicken Roll - Rs 190
+10. Veg Roll - Rs 150
+11. Fried Rice - Rs 160
+12. Spring Roll - Rs 140
+13. Momos - Rs 130
+14. Cheese Burger - Rs 160
+15. Hot Dog - Rs 140
+16. Ice Cream - Rs 80
+17. Cold Coffee - Rs 110
+18. Milk Shake - Rs 120
+19. Chocolate Cake - Rs 200
+20. Soft Drink - Rs 60
+
+Enter Item ID: 4
+Enter Quantity: 5
+
+Enter Customer Name: mohit
+Customer Type (1-Regular, 2-VIP): 2
+
+===== ORDER RECEIPT =====
+Customer Name        : mohit
+Item ID              : 4
+Item Name            : Sandwich
+Price per Item       : Rs 100
+Quantity             : 5
+Total Before Discount: Rs 500
+VIP Discount (10%)   : Rs 50
+Final Amount Payable : Rs 450
+Order Placed Successfully!
+
+====== ONLINE FOOD ORDERING SYSTEM ======
+1. Place Order
+2. Exit
+Enter your choice: 1
+
+====== FOOD MENU ======
+1. Pizza - Rs 250
+2. Burger - Rs 120
+3. Pasta - Rs 180
+4. Sandwich - Rs 100
+5. French Fries - Rs 90
+6. Noodles - Rs 160
+7. Manchurian - Rs 170
+8. Paneer Tikka - Rs 220
+9. Chicken Roll - Rs 190
+10. Veg Roll - Rs 150
+11. Fried Rice - Rs 160
+12. Spring Roll - Rs 140
+13. Momos - Rs 130
+14. Cheese Burger - Rs 160
+15. Hot Dog - Rs 140
+16. Ice Cream - Rs 80
+17. Cold Coffee - Rs 110
+18. Milk Shake - Rs 120
+19. Chocolate Cake - Rs 200
+20. Soft Drink - Rs 60
+
+Enter Item ID: 5
+Enter Quantity: 12
+
+Enter Customer Name: mohit
+Customer Type (1-Regular, 2-VIP): 1
+
+===== ORDER RECEIPT =====
+Customer Name        : mohit
+Item ID              : 5
+Item Name            : French Fries
+Price per Item       : Rs 90
+Quantity             : 12
+Total Before Discount: Rs 1080
+Discount             : Rs 0
+Final Amount Payable : Rs 1080
+Order Placed Successfully!
+
+====== ONLINE FOOD ORDERING SYSTEM ======
+1. Place Order
+2. Exit
+Enter your choice: 1
+
+====== FOOD MENU ======
+1. Pizza - Rs 250
+2. Burger - Rs 120
+3. Pasta - Rs 180
+4. Sandwich - Rs 100
+5. French Fries - Rs 90
+6. Noodles - Rs 160
+7. Manchurian - Rs 170
+8. Paneer Tikka - Rs 220
+9. Chicken Roll - Rs 190
+10. Veg Roll - Rs 150
+11. Fried Rice - Rs 160
+12. Spring Roll - Rs 140
+13. Momos - Rs 130
+14. Cheese Burger - Rs 160
+15. Hot Dog - Rs 140
+16. Ice Cream - Rs 80
+17. Cold Coffee - Rs 110
+18. Milk Shake - Rs 120
+19. Chocolate Cake - Rs 200
+20. Soft Drink - Rs 60
+
+Enter Item ID: 21
+Enter Quantity: 4
+
+Enter Customer Name: mohit
+Customer Type (1-Regular, 2-VIP): 1
+
+Error: Invalid Item ID!
+
+====== ONLINE FOOD ORDERING SYSTEM ======
+1. Place Order
+2. Exit
+Enter your choice: 1
+
+====== FOOD MENU ======
+1. Pizza - Rs 250
+2. Burger - Rs 120
+3. Pasta - Rs 180
+4. Sandwich - Rs 100
+5. French Fries - Rs 90
+6. Noodles - Rs 160
+7. Manchurian - Rs 170
+8. Paneer Tikka - Rs 220
+9. Chicken Roll - Rs 190
+10. Veg Roll - Rs 150
+11. Fried Rice - Rs 160
+12. Spring Roll - Rs 140
+13. Momos - Rs 130
+14. Cheese Burger - Rs 160
+15. Hot Dog - Rs 140
+16. Ice Cream - Rs 80
+17. Cold Coffee - Rs 110
+18. Milk Shake - Rs 120
+19. Chocolate Cake - Rs 200
+20. Soft Drink - Rs 60
+
+Enter Item ID: 4
+Enter Quantity: 6
+
+Enter Customer Name: mohit
+Customer Type (1-Regular, 2-VIP): 1
+
+===== ORDER RECEIPT =====
+Customer Name        : mohit
+Item ID              : 4
+Item Name            : Sandwich
+Price per Item       : Rs 100
+Quantity             : 6
+Total Before Discount: Rs 600
+Discount             : Rs 0
+Final Amount Payable : Rs 600
+Order Placed Successfully!
+
+====== ONLINE FOOD ORDERING SYSTEM ======
+1. Place Order
+2. Exit
+Enter your choice: 1
+
+====== FOOD MENU ======
+1. Pizza - Rs 250
+2. Burger - Rs 120
+3. Pasta - Rs 180
+4. Sandwich - Rs 100
+5. French Fries - Rs 90
+6. Noodles - Rs 160
+7. Manchurian - Rs 170
+8. Paneer Tikka - Rs 220
+9. Chicken Roll - Rs 190
+10. Veg Roll - Rs 150
+11. Fried Rice - Rs 160
+12. Spring Roll - Rs 140
+13. Momos - Rs 130
+14. Cheese Burger - Rs 160
+15. Hot Dog - Rs 140
+16. Ice Cream - Rs 80
+17. Cold Coffee - Rs 110
+18. Milk Shake - Rs 120
+19. Chocolate Cake - Rs 200
+20. Soft Drink - Rs 60
+
+Enter Item ID: 4
+Enter Quantity: -1
+
+Error: Quantity must be positive!
+
+====== ONLINE FOOD ORDERING SYSTEM ======
+1. Place Order
+2. Exit
+Enter your choice:
